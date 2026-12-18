@@ -15,7 +15,8 @@ Graciela Barberi es diseñadora gráfica (Universidad de Palermo) con máster en
 
 ## Trabajos
 
-- [Portfolio en el sitio](https://gibarberi.com/#trabajos): 15 proyectos con su caso completo.
+- [Portfolio en el sitio](https://gibarberi.com/#trabajos): 16 proyectos con su caso completo.
+- [Nubi, la agenda que te pregunta primero](https://gibarberi.com/proyectos/nubi/): app web propia de organización personal; idea, producto, diseño UX/UI, identidad y desarrollo.
 - Sitios web: ActionTech, Florería Rosamel (tienda online), LAVO Lavandería, Provisuales, Estudio Lang, Red de Receptorías, Tu Edicto Perú, Tu Edicto México y Publish Legal Notice (Estados Unidos).
 - Branding: DevPanda, Industrias Paracol, RET Estructuras Metálicas y Somos Cafetería.
 - Marketing: El Edicto, estrategia 2027.
